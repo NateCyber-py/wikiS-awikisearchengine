@@ -1,13 +1,20 @@
-# wikiS Requirements
+# wikiS
 
-Python must be installed and added to PATH.
+A wiki search engine that runs directly in your terminal and allows you to search Wikipedia articles without opening a web browser.
 
-Install Python:
+## Requirements
+
+Before installing wikiS, make sure Python is installed.
+
+Download Python:
 https://www.python.org/downloads/
 
-During installation, make sure "Add Python to PATH" is checked.
+IMPORTANT:
+During installation, check the box that says:
 
-Check if Python is installed (in your terminal):
+✓ Add Python to PATH
+
+You can verify Python is installed by running:
 
 python --version
 
@@ -15,30 +22,26 @@ or
 
 py --version
 
-Installation
+## Installation
 
-Find where your wikiS folder is located and copy the folder path.
+1. Find where your wikiS folder is located.
 
-In your terminal run:
+2. Open Command Prompt or Terminal.
+
+3. Navigate to the wikiS directory:
 
 cd "your wikiS folder location"
 
-Install wikiS:
+4. Install wikiS:
 
 py -m pip install -e .
 
-Run a search:
+## Running wikiS
+
+Run a search with:
 
 wikiS "example search"
 
 Example:
 
-wikiS "history of computers"
-
-wikiS is a wiki search engine that runs directly in your terminal and allows you to search Wikipedia articles without opening a web browser.
-
-If the command is not recognized, make sure you ran:
-
-py -m pip install -e .
-
-from inside the wikiS folder.
+wikiS "history 
