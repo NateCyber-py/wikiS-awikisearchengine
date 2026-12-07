@@ -1,0 +1,8 @@
+pyproject.toml
+wikiS.py
+wikis_cli.egg-info/PKG-INFO
+wikis_cli.egg-info/SOURCES.txt
+wikis_cli.egg-info/dependency_links.txt
+wikis_cli.egg-info/entry_points.txt
+wikis_cli.egg-info/requires.txt
+wikis_cli.egg-info/top_level.txt
