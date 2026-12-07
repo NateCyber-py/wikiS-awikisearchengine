@@ -1,6 +1,21 @@
-# wikiS 
-1 open your terminal
-2 navigate to wikiS folder (recommend to put it on your desktop)
-3 run the command "cd Desktop\wikiS"
-4 run a search with the command "wikiS "example search""
+# wikiS Requirements
+
+Python must be installed and added to PATH.
+
+Check if Python is installed:
+
+python --version
+
+or
+
+py --version
+
+To run wikiS: g
+
+find where your wikiS folder is located and copy that run cd "your wikiS folder location" in your terminal
+
+then run
+
+wikiS "example search"
+
 wikiS is a wiki search engine that runs directly in your terminal 
