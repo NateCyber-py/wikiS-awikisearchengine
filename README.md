@@ -2,7 +2,7 @@
 
 Python must be installed and added to PATH.
 
-Check if Python is installed:
+Check if Python is installed: (in your terminal)
 
 python --version
 
