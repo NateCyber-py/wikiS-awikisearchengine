@@ -44,4 +44,40 @@ wikiS "example search"
 
 Example:
 
-wikiS "history 
+wikiS "history of computers"
+
+## Troubleshooting
+
+### 'wikiS' is not recognized as an internal or external command
+
+Make sure:
+
+1. Python was installed with "Add Python to PATH" enabled.
+
+2. You ran:
+
+py -m pip install -e .
+
+from inside the wikiS folder.
+
+3. Your Python Scripts folder is in your PATH.
+
+Common locations:
+
+C:\Users\YOUR_USERNAME\AppData\Roaming\Python\PythonXXX\Scripts
+
+or
+
+C:\Users\YOUR_USERNAME\AppData\Local\Programs\Python\PythonXXX\Scripts
+
+4. After updating PATH, restart your terminal.
+
+### Python is not recognized
+
+Python was either not installed or was not added to PATH during installation.
+
+Reinstall Python and make sure:
+
+✓ Add Python to PATH
+
+is checked before installing.
